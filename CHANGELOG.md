@@ -1,3 +1,8 @@
+### 4.0.1
+
+- fix: uses locizify 11.2.0, with i18nextify 6.0.2 (i18next 27.2.9: a language code in other casing, like `EN`, matches `en-US` in `supportedLngs` again, and `dir()` returns `rtl` for `AR`), locize 4.8.0 and i18next-locize-backend 10.2.0. The test also checks that the generated HTML carries none of the newer InContext editor markers (U+2060-U+2064, i18next-subliminal 2.0).
+- chore: CI on Node 22, 24 and 26 (Node 20 was below `engines` since 4.0.0).
+
 ### 4.0.0
 
 - BREAKING: uses locizify 11 (i18nextify 6 with i18next 27). An empty translation (`""`) now renders the page's own text, like a missing one, instead of an empty element; pass `returnEmptyString: true` in the locizify options to keep empty translations blank. The [locizify changelog](https://github.com/locize/locizify/blob/master/CHANGELOG.md) and the [i18next migration guide](https://www.i18next.com/misc/migration-guide#v26.x.x-to-v27.0.0) list the details.

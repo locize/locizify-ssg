@@ -24,7 +24,8 @@ test('generated html has translations and no InContext editor markers', async (t
   })
 
   const out = await readFile(join(dir, 'out-de.html'), 'utf8')
-  assert.doesNotMatch(out, /[‌‍]/)
+  // the editor's markers: U+200C/U+200D before i18next-subliminal 2.0, U+2060-U+2064 since
+  assert.doesNotMatch(out, /[\u200B-\u200D\u2060-\u2064]/)
   assert.match(out, /<title>Hallo Welt<\/title>/)
   assert.match(out, /<p[^>]*>Hallo Welt<\/p>/)
 })
