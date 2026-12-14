@@ -1,3 +1,7 @@
+### 4.0.2
+
+- update locizify dep
+
 ### 4.0.1
 
 - fix: uses locizify 11.2.0, with i18nextify 6.0.2 (i18next 27.2.9: a language code in other casing, like `EN`, matches `en-US` in `supportedLngs` again, and `dir()` returns `rtl` for `AR`), locize 4.8.0 and i18next-locize-backend 10.2.0. The test also checks that the generated HTML carries none of the newer InContext editor markers (U+2060-U+2064, i18next-subliminal 2.0).
