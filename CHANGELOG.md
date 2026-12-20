@@ -1,3 +1,7 @@
+### 4.0.4
+
+- update locizify dep
+
 ### 4.0.3
 
 - update locizify dep
